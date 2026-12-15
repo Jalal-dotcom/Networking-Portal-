@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NetPortal | Networking Learning Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">N</span> NetPortal</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav id="nav">
+      <a href="#home" class="active">Home</a>
+      <a href="#devices">Devices</a>
+      <a href="#protocols">Protocols</a>
+      <a href="#topology">Topology</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow">NETWORKING LEARNING PORTAL</span>
+        <h1>Understand how the <span>digital world</span> connects.</h1>
+        <p>Explore networking devices, common protocols, and network designs in one simple learning portal.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#devices">Explore Topics</a>
+          <a class="btn secondary" href="#about">Learn More</a>
+        </div>
+      </div>
+      <div class="network-art" aria-label="Illustration of connected network devices">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="node central">🌐<small>Internet</small></div>
+        <div class="node n1">💻<small>Computer</small></div>
+        <div class="node n2">📱<small>Mobile</small></div>
+        <div class="node n3">🖥️<small>Server</small></div>
+        <div class="node n4">📡<small>Router</small></div>
+        <div class="connection c1"></div><div class="connection c2"></div>
+        <div class="connection c3"></div><div class="connection c4"></div>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Portal topics">
+      <div><strong>06</strong><span>Core devices</span></div>
+      <div><strong>06</strong><span>Key protocols</span></div>
+      <div><strong>03</strong><span>Network types</span></div>
+      <div><strong>01</strong><span>Learning hub</span></div>
+    </section>
+
+    <section class="section" id="devices">
+      <div class="section-heading">
+        <div><span class="eyebrow">HARDWARE</span><h2>Networking Devices</h2></div>
+        <p>Common equipment used to connect computers and share data.</p>
+      </div>
+      <div class="card-grid">
+        <article class="info-card"><div class="card-icon">📡</div><h3>Router</h3><p>Connects different networks and forwards data between them. It commonly connects a home or office network to the internet.</p><span class="tag">Network connection</span></article>
+        <article class="info-card"><div class="card-icon">🔀</div><h3>Switch</h3><p>Connects devices in a local area network (LAN) and sends data to the intended device.</p><span class="tag">LAN device</span></article>
+        <article class="info-card"><div class="card-icon">📶</div><h3>Modem</h3><p>Connects a network to an internet service provider by converting signals for the connection technology.</p><span class="tag">Internet access</span></article>
+        <article class="info-card"><div class="card-icon">🔗</div><h3>Hub</h3><p>A basic device that sends incoming data to all connected ports instead of selecting one destination.</p><span class="tag">Basic connectivity</span></article>
+        <article class="info-card"><div class="card-icon">🛡️</div><h3>Firewall</h3><p>Monitors network traffic and applies security rules to allow or block connections.</p><span class="tag">Network security</span></article>
+        <article class="info-card"><div class="card-icon">📡</div><h3>Access Point</h3><p>Allows wireless devices, such as phones and laptops, to join a wired network using Wi-Fi.</p><span class="tag">Wireless access</span></article>
+      </div>
+    </section>
+
+    <section class="section alt" id="protocols">
+      <div class="section-heading">
+        <div><span class="eyebrow">COMMUNICATION RULES</span><h2>Important Protocols</h2></div>
+        <p>Protocols are rules that help devices communicate correctly.</p>
+      </div>
+      <div class="protocol-list">
+        <div class="protocol"><b>HTTP</b><div><h3>Hypertext Transfer Protocol</h3><p>Used to transfer website information between a browser and a web server.</p></div></div>
+        <div class="protocol"><b>HTTPS</b><div><h3>Secure HTTP</h3><p>Uses encryption to help protect information exchanged with a website.</p></div></div>
+        <div class="protocol"><b>FTP</b><div><h3>File Transfer Protocol</h3><p>Used to transfer files between computers over a network.</p></div></div>
+        <div class="protocol"><b>DNS</b><div><h3>Domain Name System</h3><p>Finds the IP address associated with a domain name, such as example.com.</p></div></div>
+        <div class="protocol"><b>TCP</b><div><h3>Transmission Control Protocol</h3><p>Provides reliable, ordered delivery of data between applications.</p></div></div>
+        <div class="protocol"><b>IP</b><div><h3>Internet Protocol</h3><p>Provides addressing and routing so packets can travel between networks.</p></div></div>
+      </div>
+    </section>
+
+    <section class="section" id="topology">
+      <div class="section-heading">
+        <div><span class="eyebrow">NETWORK DESIGN</span><h2>Network Types & Topology</h2></div>
+        <p>Networks can be grouped by size and by the way devices are connected.</p>
+      </div>
+      <div class="two-column">
+        <div class="panel">
+          <h3>Types of Networks</h3>
+          <div class="type-row"><span class="type-badge">LAN</span><div><b>Local Area Network</b><p>Connects devices in a small area, such as a home, lab, or office.</p></div></div>
+          <div class="type-row"><span class="type-badge">MAN</span><div><b>Metropolitan Area Network</b><p>Connects networks across a city or large campus.</p></div></div>
+          <div class="type-row"><span class="type-badge">WAN</span><div><b>Wide Area Network</b><p>Connects networks over large geographic areas. The internet is the best-known example.</p></div></div>
+        </div>
+        <div class="panel topology-panel">
+          <h3>Star Topology</h3>
+          <p>In a star topology, every device connects to a central switch or hub.</p>
+          <div class="star-diagram">
+            <span class="device d-top">💻</span><span class="device d-left">🖥️</span>
+            <span class="device d-right">💻</span><span class="device d-bottom">🖨️</span>
+            <span class="switch">Switch</span>
+            <i class="line l-top"></i><i class="line l-left"></i><i class="line l-right"></i><i class="line l-bottom"></i>
+          </div>
+          <small>Illustrative diagram — not a physical wiring plan.</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="quiz-section" id="about">
+      <div>
+        <span class="eyebrow">CHECK YOUR KNOWLEDGE</span>
+        <h2>Quick Networking Quiz</h2>
+        <p>Test what you have learned from this portal.</p>
+      </div>
+      <div class="quiz-box">
+        <p class="question" id="question">Which device connects different networks?</p>
+        <div class="answers" id="answers">
+          <button data-answer="Hub">Hub</button>
+          <button data-answer="Router">Router</button>
+          <button data-answer="Keyboard">Keyboard</button>
+        </div>
+        <p class="feedback" id="feedback" aria-live="polite">Choose an answer to check it.</p>
+        <button class="next-btn" id="nextQuestion">Next Question →</button>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span class="brand-mark">N</span> NetPortal</a><p>Networking Learning Portal · Student Project</p><span>© <span id="year"></span> NetPortal</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
